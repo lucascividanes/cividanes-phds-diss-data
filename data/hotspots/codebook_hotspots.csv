@@ -1,0 +1,20 @@
+variable,description
+year,Election year (municipal elections)
+uf,State
+cd_tse,Municipality code (TSE)
+cd_ibge,Municipality code (IBGE)
+municipality,Municipality name
+nr_candidate,Candidate's ballot number
+candidate,Candidate's ballot name (TSE)
+party,Party
+result,Result as recorded by TSE
+elected,1 if elected
+id_local,Polling station id: TSE municipality_station_zone codes
+station_name,Polling station name (geocoded station list 2008-2020; TSE 2024)
+lat,Latitude (WGS84)
+lon,Longitude (WGS84)
+cand_votes_station,Candidate's votes at the station
+council_votes_station,All council votes cast at the station
+vote_share_station,Candidate's share of the station's council vote (the variable tested)
+gi_z,"Local Getis-Ord Gi* z-value (inverse-distance weights in metres, station included as its own neighbour)"
+p_adj_bh,Permutation p-value adjusted by Benjamini-Hochberg across the candidate's stations; hotspot if gi_z > 0 and p_adj_bh < 0.05

@@ -1,0 +1,24 @@
+variable,description
+id,Row identifier (this file only)
+year,Budget year of the amendment
+sei,Casa Civil SEI process number
+sei_executor,"Executing agency's own SEI process number (secretariats' LAI answers; 2021-2024, SEME/SMC/SMDHC/SMS/SUB)"
+councilor,Councilor (ballot name; spelling unified across years)
+nr_2020,Councilor's 2020 candidate number (2021-2024 only)
+party,Councilor's party at the time (2021-2024 only)
+agency,Executing agency as recorded by Casa Civil
+agency_group,"Executing agency, grouped"
+policy_area,"Policy area of the executing agency (Social, Urban, Political, Other)"
+object,Object of the amendment (2021-2024 only)
+type,Type of expense (2021-2024; from the secretariats' LAI answers where available)
+value,"Released value, nominal R$"
+value_committed,"Committed value (empenhado), nominal R$; SEME, SMC and SMDHC 2021-2024 only (LAI)"
+status,Release status (Released; missing when the source does not record it)
+cnpj,"CNPJ of the executing entity (LAI answers; 2021-2024, SEME/SMC/SMDHC/SMS/SUB)"
+organization,"Name of the executing entity (SMC LAI answers, Ch. 2 site file, or MOSC/IPEA)"
+npo,Executing entity is a civil society organization listed in MOSC/IPEA (TRUE/FALSE; SEME/SMC/SMDHC 2021-2024 only)
+located,Amendment has a geocoded site in the city of São Paulo
+lat,Latitude (WGS84)
+lon,Longitude (WGS84)
+loc_source,"Location source: execution address from the LAI answer, or the organization's headquarters (MOSC)"
+address,Address used for the location

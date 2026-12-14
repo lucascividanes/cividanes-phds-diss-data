@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Data files are stored byte for byte (no line-ending conversion)
+data/** -text
