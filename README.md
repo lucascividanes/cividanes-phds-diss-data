@@ -23,7 +23,7 @@ Lucas Antonio Cividanes Gomes (Political Science, University of São Paulo):
 | `data/codebook.csv` | Variables of the amendments file |
 | `data/hotspots_2020.json` | 2020 hotspots of the councilors with 2021–2024 amendments |
 
-The full hotspot data set, as one CSV per municipality-election, is archived on Zenodo: [TODO: DOI].
+The full hotspot data set, as one CSV per municipality-election, is archived on Zenodo: [doi:10.5281/zenodo.25200130](https://doi.org/10.5281/zenodo.25200130).
 
 ## Sources
 
@@ -35,7 +35,7 @@ IPEA: Mapa das Organizações da Sociedade Civil (MOSC). Receita Federal: public
 ## Citation
 
 Cividanes Gomes, Lucas Antonio. 2026. *Vote hotspots of council candidates in 128 Brazilian municipalities,
-2008–2024* [data set]. University of São Paulo.
+2008–2024* [data set]. Version 1.0. Zenodo. https://doi.org/10.5281/zenodo.25200130
 
 Cividanes Gomes, Lucas Antonio. 2026. *Council amendments in São Paulo, 2009–2024* [data set]. University of
 São Paulo.
